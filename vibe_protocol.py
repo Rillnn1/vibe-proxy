@@ -152,7 +152,7 @@ def build_vibe_metadata(
     launch = build_launch_context(
         agent_entrypoint="cli",
         agent_version=VIBE_VERSION,
-        client_name="vibe-cli",
+        client_name="vibe_rs",
         client_version=VIBE_VERSION,
         terminal_emulator=TerminalEmulator.UNKNOWN,
     )
