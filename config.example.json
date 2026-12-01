@@ -1,0 +1,33 @@
+{
+  "host": "127.0.0.1",
+  "port": 8318,
+  "proxy_api_keys": [],
+  "trusted_proxies": [
+    "127.0.0.1",
+    "::1"
+  ],
+  "trust_cf_header": false,
+  "admin_path": "/vibe-panel",
+  "admin_username": "admin",
+  "admin_password_hash": "",
+  "admin_token": "",
+  "session_secret": "",
+  "session_epoch": 1,
+  "session_ttl_s": 43200,
+  "remember_ttl_s": 2592000,
+  "auto_import_vibe_env": false,
+  "max_request_body_mb": 16,
+  "api_base": "https://api.mistral.ai/v1",
+  "console_base": "https://console.mistral.ai",
+  "oidc_issuer": "https://auth.mistral.ai",
+  "oidc_client_id": "829da7e7-628f-4795-829a-8cca609c76d4",
+  "oidc_audience": "https://api.mistral.ai",
+  "budget_guard_enabled": true,
+  "budget_guard_auto_pause": true,
+  "allow_payg_overage": false,
+  "routing_strategy": "sticky_priority",
+  "budget_poll_interval_s": 180,
+  "model_catalog_ttl_s": 600,
+  "request_timeout_s": 300.0,
+  "max_log_entries": 200
+}
